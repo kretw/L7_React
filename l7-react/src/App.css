@@ -1,0 +1,42 @@
+.app-wrapper { font-family: Arial, sans-serif; min-height: 100vh; background-color: #fff; }
+
+.nav-bar { background-color: #FFDADA; height: 60px; display: flex; justify-content: center; align-items: center; gap: 80px; margin-bottom: 60px; }
+.nav-bar span { cursor: pointer; font-size: 16px; }
+.nav-bar span.active { font-weight: bold; }
+
+.table-area { max-width: 1000px; margin: 0 auto; position: relative; }
+.todo-table { width: 100%; border-collapse: collapse; border: 2px solid #000; table-layout: fixed; }
+
+.col-desc { width: 60%; }
+.col-status { width: 22%; }
+.col-date { width: 18%; }
+
+.todo-table th { border: 1px solid #000; padding: 5px 12px; text-align: center; height: 35px; background: white; font-weight: bold; }
+.todo-table td { border: 1px solid #000; padding: 12px; text-align: center; height: 70px; word-wrap: break-word; }
+
+.todo-row { position: relative; }
+.delete-container { position: absolute; right: -60px; top: 50%; transform: translateY(-50%); }
+.icon-del { background-color: #FFDADA; border: none; border-radius: 8px; padding: 8px; cursor: pointer; display: flex; }
+
+.custom-dropdown { position: relative; width: 100%; text-align: left; }
+.custom-dropdown.half-width { width: 50%; }
+
+.dropdown-selected { padding: 8px 12px; border: 1px solid #000; display: flex; justify-content: space-between; align-items: center; cursor: pointer; font-size: 14px; }
+.dropdown-options { position: absolute; top: 100%; left: 0; width: 100%; border: 1px solid #000; z-index: 10; background: #fff; }
+.dropdown-option { padding: 8px 12px; cursor: pointer; border-bottom: 1px solid #000; font-size: 14px; }
+.dropdown-option:last-child { border-bottom: none; }
+
+.st-done { background-color: #D0FFBA !important; }
+.st-active { background-color: #FFDADA !important; }
+.st-cancel { background-color: #FEF9C3 !important; }
+.expired { color: #FF0000 !important; font-weight: bold; }
+
+.main-add-btn { display: block; margin: 40px auto; background-color: #FFDADA; border: none; padding: 12px 30px; border-radius: 10px; cursor: pointer; }
+.modal-overlay { position: fixed; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.1); display: flex; justify-content: center; align-items: center; z-index: 100; }
+.modal-content { background: white; width: 600px; padding: 40px; border-radius: 15px; border: 2px solid #FFDADA; position: relative; }
+.modal-title { text-align: center; margin-bottom: 35px; font-weight: bold; font-size: 24px; }
+.close-x { position: absolute; top: 20px; right: 20px; background: none; border: none; cursor: pointer; }
+.form-group { display: flex; align-items: center; margin-bottom: 25px; gap: 20px; }
+.form-group label { width: 100px; font-size: 18px; }
+.form-group input { flex: 1; padding: 12px; border: 1px solid #FFDADA; border-radius: 4px; font-size: 16px; }
+.modal-submit-btn { background-color: #FFDADA; border: none; padding: 15px 45px; border-radius: 10px; cursor: pointer; display: block; margin: 20px auto 0; font-size: 16px; }
